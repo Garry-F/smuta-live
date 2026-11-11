@@ -1,0 +1,12 @@
+[
+    {
+        "is_chat_changer": false, 
+        "mentioned_member": 1,
+        "message": {
+            "author": 0,
+            "text": "Lorem ipsum",
+            "is_notify": false,
+            "attachment_url": ""
+        }
+    }
+]

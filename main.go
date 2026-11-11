@@ -50,6 +50,7 @@ func nextHandler(broker *Broker) http.HandlerFunc {
 func main() {
 	broker := NewBroker()
 	http.HandleFunc("GET /messages", sseHandler(broker))
+	http.HandleFunc("POST /next", nextHandler(broker))
 	fmt.Println("Сервер запущен на http://localhost:8080/events")
 	http.ListenAndServe(":8080", nil)
 }
