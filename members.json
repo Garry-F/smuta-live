@@ -1,8 +1,8 @@
 [
     {
-        "id": 1,
-        "name": "",
-        "username": "",
+        "id": 0,
+        "name": "Nothing",
+        "username": "nothing",
         "avatar_url": "",
         "is_admin": false
     }

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Семинар — Панель ведущего</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background-color: #161515;
+      color: #E0E0E0;
+      padding: 32px 20px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .admin-container {
+      width: 100%;
+      max-width: 760px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Шапка с онлайном */
+    .admin-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      background: #1F1D1D;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+    }
+
+    .admin-header h1 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .online-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(93, 13, 13, 0.4);
+      border: 1px solid rgba(93, 13, 13, 0.8);
+      padding: 8px 16px;
+      border-radius: 9999px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #FFFFFF;
+    }
+
+    .online-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #25D366;
+      box-shadow: 0 0 8px #25D366;
+    }
+
+    /* Карточки управления */
+    .card {
+      background: #1F1D1D;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card-title {
+      font-size: 17px;
+      font-weight: 500;
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding-bottom: 12px;
+    }
+
+    /* Кнопки шагов */
+    .step-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 500;
+      padding: 14px 20px;
+      transition: transform 0.1s ease, filter 0.15s ease, background-color 0.15s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .btn-next {
+      background: linear-gradient(135deg, #7C1414 0%, #5D0D0D 100%);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(93, 13, 13, 0.4);
+    }
+
+    .btn-next:hover {
+      filter: brightness(1.15);
+    }
+
+    .btn-skip {
+      background: #2C2C2C;
+      color: #D5D5D5;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-skip:hover {
+      background: #383838;
+      color: #FFFFFF;
+    }
+
+    /* Форма кастомного шага */
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    label {
+      font-size: 13px;
+      color: #A0A0A0;
+    }
+
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      background: #151414;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 15px;
+      padding: 12px 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="text"]:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #7C1414;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-group input {
+      width: 18px;
+      height: 18px;
+      accent-color: #7C1414;
+      cursor: pointer;
+    }
+
+    .btn-submit {
+      background: #28a745;
+      color: #FFFFFF;
+      margin-top: 8px;
+      font-size: 16px;
+    }
+
+    .btn-submit:hover {
+      filter: brightness(1.1);
+    }
+
+    /* Лог последних действий */
+    .log-panel {
+      font-family: monospace;
+      font-size: 12px;
+      background: #111010;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 12px;
+      height: 110px;
+      overflow-y: auto;
+      color: #888;
+    }
+
+    .log-item {
+      margin-bottom: 4px;
+    }
+
+    .log-item.success { color: #5cd876; }
+    .log-item.error { color: #f87171; }
+  </style>
+</head>
+<body>
+
+  <div class="admin-container">
+    
+    <!-- Шапка -->
+    <header class="admin-header">
+      <h1>Управление семинаром</h1>
+      <div class="online-badge">
+        <div class="online-dot"></div>
+        <span>Онлайн: <strong id="adminOnlineCount">0</strong> чел.</span>
+      </div>
+    </header>
+
+    <!-- Управление сценарием -->
+    <section class="card">
+      <h2 class="card-title">Сценарий</h2>
+      <div class="step-buttons">
+        <button class="btn-next" onclick="sendPost('/next', 'Следующий шаг')">
+          <span>▶ Следующий шаг</span>
+        </button>
+        <button class="btn-skip" onclick="sendPost('/skipStep', 'Пропуск шага')">
+          <span>⏭ Пропустить шаг</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Отправка кастомного сообщения -->
+    <section class="card">
+      <h2 class="card-title">Отправить сообщение на лету (Custom Step)</h2>
+      
+      <div class="form-group">
+        <label for="customAuthor">Автор сообщения:</label>
+        <select id="customAuthor">
+          <option value="0">0: Без автора (или системное)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="customText">Текст сообщения:</label>
+        <textarea id="customText" placeholder="Введите текст сообщения..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="customAttachment">URL вложения (картинка, опционально):</label>
+        <input type="text" id="customAttachment" placeholder="https://example.com/image.png">
+      </div>
+
+      <div class="form-group">
+        <label class="checkbox-group">
+          <input type="checkbox" id="customIsNotify">
+          <span>Системное уведомление (плашка по центру без бабла автора)</span>
+        </label>
+      </div>
+
+      <hr style="border: 0; border-top: 1px solid rgba(255, 255, 255, 0.08); margin: 4px 0;">
+
+      <div class="form-group">
+        <label class="checkbox-group">
+          <input type="checkbox" id="customIsChatChanger" onchange="toggleChatChangerFields(this.checked)">
+          <span><strong>is_chat_changer</strong> (очистить историю чата у всех клиентов)</span>
+        </label>
+      </div>
+
+      <div class="form-group" id="groupChatTitle" style="display: none;">
+        <label for="customNewTitle">Новое название чата:</label>
+        <input type="text" id="customNewTitle" placeholder="Введите новый заголовок...">
+      </div>
+
+      <button class="btn-submit" onclick="sendCustomStep()">
+        <span>✉ Отправить в чат</span>
+      </button>
+    </section>
+
+    <!-- Лог запросов -->
+    <section class="card">
+      <h2 class="card-title">Лог отправки команд</h2>
+      <div class="log-panel" id="adminLog"></div>
+    </section>
+
+  </div>
+
+  <script>
+    const adminOnlineCount = document.getElementById('adminOnlineCount');
+    const customAuthor = document.getElementById('customAuthor');
+    const adminLog = document.getElementById('adminLog');
+
+    function log(message, type = 'info') {
+      const time = new Date().toLocaleTimeString();
+      const div = document.createElement('div');
+      div.className = `log-item ${type}`;
+      div.textContent = `[${time}] ${message}`;
+      adminLog.prepend(div);
+    }
+
+    function toggleChatChangerFields(checked) {
+      document.getElementById('groupChatTitle').style.display = checked ? 'flex' : 'none';
+    }
+
+    // Подключение к SSE для синхронизации онлайна и списка участников
+    const es = new EventSource('/chat');
+
+    es.addEventListener('init', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        if (typeof data.online_count !== 'undefined') {
+          adminOnlineCount.textContent = data.online_count;
+        }
+
+        // Заполнение селектора авторов из массива members
+        if (Array.isArray(data.members)) {
+          customAuthor.innerHTML = '<option value="0">0: Без автора (или ведущий)</option>';
+          data.members.forEach((m, idx) => {
+            const opt = document.createElement('option');
+            // Индекс участника: если в сценарии индексация 1-based, то idx + 1, иначе idx
+            const authorId = idx + 1;
+            opt.value = authorId;
+            opt.textContent = `${authorId}: ${m.name || 'Без имени'} (@${m.username || 'user'})`;
+            customAuthor.appendChild(opt);
+          });
+        }
+        log('SSE init получен успешно', 'success');
+      } catch (err) {
+        log('Ошибка разбора init: ' + err.message, 'error');
+      }
+    });
+
+    es.addEventListener('count', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        if (typeof data.count !== 'undefined') {
+          adminOnlineCount.textContent = data.count;
+        }
+      } catch (err) {
+        console.error(err);
+      }
+    });
+
+    // Отправка стандартных POST-запросов (/next, /skipStep)
+    function sendPost(endpoint, actionName) {
+      log(`Отправка запроса: ${actionName}...`);
+      fetch(endpoint, {
+        method: 'POST'
+      })
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json().catch(() => ({}));
+        log(`${actionName} выполнен успешно: ` + JSON.stringify(data), 'success');
+      })
+      .catch((err) => {
+        log(`Ошибка ${actionName}: ${err.message}`, 'error');
+      });
+    }
+
+    // Отправка POST /custom-step
+    function sendCustomStep() {
+      const text = document.getElementById('customText').value.trim();
+      const authorId = parseInt(customAuthor.value, 10) || 0;
+      const isNotify = document.getElementById('customIsNotify').checked;
+      const attachmentUrl = document.getElementById('customAttachment').value.trim();
+      const isChatChanger = document.getElementById('customIsChatChanger').checked;
+      const newTitle = document.getElementById('customNewTitle').value.trim();
+
+      if (!text && !attachmentUrl && !isChatChanger) {
+        alert('Пожалуйста, введите текст сообщения или прикрепите ссылку на картинку.');
+        return;
+      }
+
+      const payload = {
+        is_chat_changer: isChatChanger,
+        new_chat_title: newTitle,
+        mentioned_member: 0,
+        message: {
+          author: authorId,
+          text: text,
+          is_notify: isNotify,
+          attachment_url: attachmentUrl
+        }
+      };
+
+      log('Отправка Custom Step...');
+      fetch('/custom-step', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      })
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        log('Кастомное сообщение отправлено в чат', 'success');
+        document.getElementById('customText').value = '';
+        document.getElementById('customAttachment').value = '';
+      })
+      .catch((err) => {
+        log('Ошибка отправки Custom Step: ' + err.message, 'error');
+      });
+    }
+  </script>
+</body>
+</html>

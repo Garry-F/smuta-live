@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Семинар — Чат участника</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background-color: #161515;
+      color: #FFFFFF;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Радиальные градиенты в углах для эффекта глубины */
+    .bg-gradients {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(93, 13, 13, 0.50) 0%, rgba(93, 13, 13, 0) 55%),
+        radial-gradient(circle at 100% 100%, rgba(93, 13, 13, 0.25) 0%, rgba(93, 13, 13, 0) 55%);
+    }
+
+    /* === 1. ЭКРАН ОЖИДАНИЯ (ЛОББИ) === */
+    #lobbyScreen {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.4s ease, visibility 0.4s;
+    }
+
+    .lobby-logo {
+      width: 154px;
+      height: 92px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lobby-text {
+      margin-top: 12px;
+      font-size: 20px;
+      font-weight: 400;
+      color: #C9C9C9;
+      text-align: center;
+      letter-spacing: 0.2px;
+    }
+
+    /* === 2. ЭКРАН ЧАТА === */
+    #chatScreen {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      height: 100dvh;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.4s ease, visibility 0.4s;
+    }
+
+    /* Тайловый фон чата с 25% прозрачности */
+    .chat-tile-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      opacity: 0.25;
+      /* Замените на свою картинку: url('/static/tile.png') */
+      background-image: radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px);
+      background-size: 20px 20px;
+      background-repeat: repeat;
+    }
+
+    /* Верхняя плашка с названием чата */
+    .chat-header {
+      height: 52px;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      outline: 1px solid rgba(255, 255, 255, 0.15);
+      position: relative;
+      z-index: 20;
+    }
+
+    .chat-header h1 {
+      font-size: 16px;
+      font-weight: 400;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 0 16px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Область сообщений */
+    .messages-container {
+      flex: 1;
+      overflow-y: auto;
+      padding: 32px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      scroll-behavior: smooth;
+    }
+
+    /* Обычное сообщение */
+    .message-item {
+      display: flex;
+      align-items: flex-end;
+      gap: 12px;
+      max-width: 90%;
+      animation: msgAppear 0.25s ease-out;
+    }
+
+    @keyframes msgAppear {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .msg-avatar {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #2C2C2C;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #DDD;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .msg-content {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .msg-author-name {
+      font-size: 12px;
+      color: #A0A0A0;
+      padding-left: 4px;
+    }
+
+    .msg-bubble {
+      background: linear-gradient(135deg, #5D0D0D 0%, #471616 100%);
+      color: #FFFFFF;
+      padding: 12px 16px;
+      border-radius: 18px 18px 18px 4px;
+      font-size: 15px;
+      line-height: 1.4;
+      word-break: break-word;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    .msg-attachment {
+      margin-top: 8px;
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Системное уведомление (как в Telegram) */
+    .notify-bubble {
+      align-self: center;
+      max-width: 85%;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #E0E0E0;
+      font-size: 13px;
+      padding: 6px 16px;
+      border-radius: 9999px;
+      text-align: center;
+      margin: 4px auto;
+      line-height: 1.4;
+      animation: msgAppear 0.25s ease-out;
+    }
+
+    /* Нижняя панель быстрых реакций */
+    .reactions-bar {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      background: rgba(22, 21, 21, 0.85);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      position: relative;
+      z-index: 20;
+    }
+
+    .btn-react {
+      height: 48px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.05);
+      font-size: 22px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.1s ease, background 0.15s ease;
+      user-select: none;
+    }
+
+    .btn-react:active {
+      transform: scale(0.88);
+      background: rgba(93, 13, 13, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Фон с градиентами -->
+  <div class="bg-gradients"></div>
+
+  <!-- 1. Экран ожидания (Лобби) -->
+  <div id="lobbyScreen">
+    <!-- Логотип (154x92) -->
+    <img src="/static/logo.png" alt="Логотип" class="lobby-logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'154\' height=\'92\' viewBox=\'0 0 154 92\' fill=\'none\'><rect width=\'154\' height=\'92\' rx=\'16\' fill=\'%235D0D0D\' fill-opacity=\'0.3\'/><path d=\'M77 26L92 56H62L77 26Z\' fill=\'%23C9C9C9\'/></svg>'">
+    <div class="lobby-text">Ожидаем начала</div>
+  </div>
+
+  <!-- 2. Экран чата -->
+  <div id="chatScreen">
+    <div class="chat-tile-bg"></div>
+
+    <!-- Шапка чата (52px) -->
+    <header class="chat-header">
+      <h1 id="chatTitle">Семинар</h1>
+    </header>
+
+    <!-- Сообщения -->
+    <main class="messages-container" id="messagesContainer"></main>
+
+    <!-- Панель быстрых реакций -->
+    <footer class="reactions-bar">
+      <button class="btn-react" onclick="sendReaction('👍')">👍</button>
+      <button class="btn-react" onclick="sendReaction('🔥')">🔥</button>
+      <button class="btn-react" onclick="sendReaction('❤️')">❤️</button>
+      <button class="btn-react" onclick="sendReaction('😮')">😮</button>
+      <button class="btn-react" onclick="sendReaction('😂')">😂</button>
+    </footer>
+  </div>
+
+  <script>
+    let membersList = [];
+    let isStarted = false;
+
+    const lobbyScreen = document.getElementById('lobbyScreen');
+    const chatScreen = document.getElementById('chatScreen');
+    const chatTitle = document.getElementById('chatTitle');
+    const messagesContainer = document.getElementById('messagesContainer');
+
+    function setStarted(started) {
+      if (isStarted === started) return;
+      isStarted = started;
+      if (isStarted) {
+        lobbyScreen.style.opacity = '0';
+        lobbyScreen.style.visibility = 'hidden';
+        chatScreen.style.visibility = 'visible';
+        chatScreen.style.opacity = '1';
+        scrollToBottom();
+      } else {
+        lobbyScreen.style.visibility = 'visible';
+        lobbyScreen.style.opacity = '1';
+        chatScreen.style.opacity = '0';
+        chatScreen.style.visibility = 'hidden';
+      }
+    }
+
+    function scrollToBottom() {
+      requestAnimationFrame(() => {
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+      });
+    }
+
+    function getMember(authorIndex) {
+      if (!authorIndex || authorIndex === 0) return null;
+      if (membersList[authorIndex - 1]) return membersList[authorIndex - 1];
+      if (membersList[authorIndex]) return membersList[authorIndex];
+      return null;
+    }
+
+    function renderMessage(msg) {
+      if (!msg) return;
+
+      // Системное уведомление (pill по центру)
+      if (msg.is_notify) {
+        const div = document.createElement('div');
+        div.className = 'notify-bubble';
+        div.textContent = msg.text || '';
+        messagesContainer.appendChild(div);
+        scrollToBottom();
+        return;
+      }
+
+      const member = getMember(msg.author);
+      const name = member ? member.name : '';
+      const avatarUrl = member && member.avatar_url ? member.avatar_url : '';
+      const initial = name ? name.charAt(0).toUpperCase() : '?';
+
+      const item = document.createElement('div');
+      item.className = 'message-item';
+
+      const avatarBox = document.createElement('div');
+      avatarBox.className = 'msg-avatar';
+      if (avatarUrl) {
+        const img = document.createElement('img');
+        img.src = avatarUrl;
+        img.alt = name;
+        img.style.width = '100%';
+        img.style.height = '100%';
+        img.style.objectFit = 'cover';
+        img.onerror = () => { avatarBox.textContent = initial; };
+        avatarBox.appendChild(img);
+      } else {
+        avatarBox.textContent = initial;
+      }
+
+      const contentBox = document.createElement('div');
+      contentBox.className = 'msg-content';
+
+      if (name) {
+        const authorEl = document.createElement('div');
+        authorEl.className = 'msg-author-name';
+        authorEl.textContent = name;
+        contentBox.appendChild(authorEl);
+      }
+
+      const bubble = document.createElement('div');
+      bubble.className = 'msg-bubble';
+      bubble.textContent = msg.text || '';
+
+      if (msg.attachment_url) {
+        const attachImg = document.createElement('img');
+        attachImg.src = msg.attachment_url;
+        attachImg.className = 'msg-attachment';
+        attachImg.loading = 'lazy';
+        bubble.appendChild(attachImg);
+      }
+
+      contentBox.appendChild(bubble);
+      item.appendChild(avatarBox);
+      item.appendChild(contentBox);
+
+      messagesContainer.appendChild(item);
+      scrollToBottom();
+    }
+
+    // Подключение к SSE
+    const es = new EventSource('/chat');
+
+    es.addEventListener('init', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        if (data.members) membersList = data.members;
+        if (data.title) chatTitle.textContent = data.title;
+        
+        messagesContainer.innerHTML = '';
+        if (Array.isArray(data.messages)) {
+          data.messages.forEach(renderMessage);
+        }
+
+        if (data.is_started) {
+          setStarted(true);
+        }
+      } catch (err) {
+        console.error('Ошибка обработки init:', err);
+      }
+    });
+
+    es.addEventListener('step', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        setStarted(true);
+
+        if (data.is_chat_changer) {
+          messagesContainer.innerHTML = '';
+        }
+        if (data.new_chat_title) {
+          chatTitle.textContent = data.new_chat_title;
+        }
+        if (data.message) {
+          renderMessage(data.message);
+        }
+      } catch (err) {
+        console.error('Ошибка обработки step:', err);
+      }
+    });
+
+    // Отправка эмодзи через POST /react
+    function sendReaction(emoji) {
+      fetch('/react', {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain; charset=UTF-8' },
+        body: emoji
+      }).catch(err => console.error('Ошибка отправки реакции:', err));
+    }
+  </script>
+</body>
+</html>

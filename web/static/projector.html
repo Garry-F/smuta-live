@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1440, initial-scale=1.0">
+  <title>Семинар — Экран проектора</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background-color: #161515;
+      color: #FFFFFF;
+      width: 1440px;
+      height: 900px;
+      overflow: hidden;
+      position: relative;
+      margin: 0 auto;
+    }
+
+    /* Радиальный градиент справа снизу, уходящий за экран (5D0D0D от 50% до 0%) */
+    .bg-corner-gradient {
+      position: absolute;
+      right: -100px;
+      bottom: -100px;
+      width: 900px;
+      height: 900px;
+      background: radial-gradient(circle, rgba(93, 13, 13, 0.50) 0%, rgba(93, 13, 13, 0) 70%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Логотип слева сверху: 118x72, отступы 32 и 32 */
+    .projector-logo {
+      position: absolute;
+      top: 32px;
+      left: 32px;
+      width: 118px;
+      height: 72px;
+      object-fit: contain;
+      z-index: 20;
+    }
+
+    /* Слева снизу серый круг 64x64, фон #2C2C2C, отступы 48 от краев */
+    .reaction-origin-circle {
+      position: absolute;
+      bottom: 48px;
+      left: 48px;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #2C2C2C;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 30;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Контейнер для вылетающих анимированных эмодзи */
+    #reactionsLayer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      overflow: hidden;
+    }
+
+    .flying-emoji {
+      position: absolute;
+      left: 64px; /* центрировано над кругом */
+      bottom: 80px;
+      font-size: 38px;
+      user-select: none;
+      will-change: transform, opacity;
+      animation: floatUp 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes floatUp {
+      0% {
+        opacity: 0;
+        transform: translate3d(0, 0, 0) scale(0.4);
+      }
+      15% {
+        opacity: 1;
+        transform: translate3d(var(--x-shift-mid), -120px, 0) scale(1.2);
+      }
+      70% {
+        opacity: 0.9;
+        transform: translate3d(var(--x-shift-end), -500px, 0) scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(var(--x-shift-final), -750px, 0) scale(0.8);
+      }
+    }
+
+    /* Блок QR-кода: E0E0E0 3% fill, Stroke E0E0E0 20% inside 1px, скругление 28 */
+    .qr-wrapper {
+      position: absolute;
+      top: 50%;
+      right: 180px; /* В лобби */
+      transform: translateY(-50%);
+      padding: 24px;
+      border-radius: 28px;
+      background: rgba(224, 224, 224, 0.03);
+      border: 1px solid rgba(224, 224, 224, 0.20);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      z-index: 20;
+      transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Состояние QR-кода в режиме чата: съезжает к правой стене с отступом 88px */
+    body.chat-active .qr-wrapper {
+      right: 88px;
+    }
+
+    .qr-inner-box {
+      width: 406px;
+      height: 406px;
+      border-radius: 28px;
+      background: #1A1919;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr-image {
+      width: 358px;
+      height: 358px;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+
+    /* Блок участников: 368x171, по центру вертикали, отступ слева 245 */
+    .lobby-counter-block {
+      position: absolute;
+      left: 245px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 368px;
+      height: 171px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      z-index: 20;
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    body.chat-active .lobby-counter-block {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-50%) scale(0.9);
+    }
+
+    .counter-text {
+      font-size: 64px;
+      font-weight: 700;
+      color: #5D0D0D;
+      text-shadow: 0 4px 8px #5D0D0D;
+      line-height: 1;
+      letter-spacing: 0.5px;
+    }
+
+    /* Прогресс-бар участников: картинка 368x59 */
+    .progressbar-container {
+      position: relative;
+      width: 368px;
+      height: 59px;
+      margin-top: 16px;
+    }
+
+    /* Картинка-подложка: 25% прозрачности (замените на /static/progress-bg.png) */
+    .progress-track {
+      position: absolute;
+      inset: 0;
+      width: 368px;
+      height: 59px;
+      opacity: 0.25;
+    }
+
+    /* Обрезанная картинка-заливка (замените на /static/progress-fill.png) */
+    .progress-fill-mask {
+      position: absolute;
+      inset: 0;
+      height: 59px;
+      width: 0%;
+      overflow: hidden;
+      transition: width 0.4s ease;
+    }
+
+    .progress-fill {
+      width: 368px;
+      height: 59px;
+      display: block;
+    }
+
+    /* === БЛОК ЧАТА НА ЭТАПЕ ЧАТА === */
+    /* Ширина 628, высота во весь экран, отступ слева 182 */
+    .chat-panel {
+      position: absolute;
+      left: 182px;
+      top: 0;
+      width: 628px;
+      height: 900px;
+      display: flex;
+      flex-direction: column;
+      z-index: 25;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(-24px);
+      transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    body.chat-active .chat-panel {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(0);
+    }
+
+    /* Плашка 52px */
+    .projector-chat-header {
+      height: 52px;
+      min-height: 52px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 24px;
+    }
+
+    .projector-chat-header h1 {
+      font-size: 20px;
+      font-weight: 500;
+      color: #FFFFFF;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Область сообщений: отступы во все стороны 24px */
+    .projector-messages {
+      flex: 1;
+      overflow-y: hidden; /* Автоскролл скриптом */
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .proj-msg-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      animation: projMsgIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes projMsgIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Аватарка 64px */
+    .proj-avatar {
+      width: 64px;
+      height: 64px;
+      min-width: 64px;
+      border-radius: 50%;
+      background: #2C2C2C;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 500;
+      color: #FFFFFF;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .proj-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .proj-msg-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .proj-author-name {
+      font-size: 16px;
+      font-weight: 500;
+      color: #D0D0D0;
+      padding-left: 4px;
+    }
+
+    /* Бабл сообщения: отступы до текста 20px, шрифт 20px, градиент 5D0D0D до 471616 */
+    .proj-bubble {
+      background: linear-gradient(135deg, #5D0D0D 0%, #471616 100%);
+      color: #FFFFFF;
+      padding: 20px;
+      border-radius: 24px;
+      font-size: 20px;
+      line-height: 1.4;
+      word-break: break-word;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .proj-attachment {
+      margin-top: 14px;
+      max-width: 100%;
+      max-height: 280px;
+      border-radius: 16px;
+      display: block;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    /* Системное уведомление (pill по центру) */
+    .proj-notify {
+      align-self: center;
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #E0E0E0;
+      font-size: 16px;
+      padding: 10px 28px;
+      border-radius: 9999px;
+      text-align: center;
+      margin: 8px auto;
+      max-width: 85%;
+      animation: projMsgIn 0.35s ease-out;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Фоновый градиент справа снизу -->
+  <div class="bg-corner-gradient"></div>
+
+  <!-- Логотип слева сверху (118x72) -->
+  <img src="/static/logo.png" alt="Логотип" class="projector-logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'118\' height=\'72\' viewBox=\'0 0 118 72\' fill=\'none\'><rect width=\'118\' height=\'72\' rx=\'16\' fill=\'%235D0D0D\' fill-opacity=\'0.3\'/><path d=\'M59 18L74 48H44L59 18Z\' fill=\'%23C9C9C9\'/></svg>'">
+
+  <!-- Слева снизу серый круг 64x64 с сердечком (откуда вылетают эмодзи) -->
+  <div class="reaction-origin-circle" id="reactionOrigin">
+    <!-- SVG сердечка (размеры 24x21, как указано в ТЗ) -->
+    <svg width="24" height="21" viewBox="0 0 24 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 20.35L10.55 19.03C5.4 14.36 2 11.28 2 7.5C2 4.42 4.42 2 7.5 2C9.24 2 10.91 2.81 12 4.09C13.09 2.81 14.76 2 16.5 2C19.58 2 22 4.42 22 7.5C22 11.28 18.6 14.36 13.45 19.04L12 20.35Z" fill="#C9C9C9"/>
+    </svg>
+  </div>
+
+  <!-- Слой для летящих эмодзи -->
+  <div id="reactionsLayer"></div>
+
+  <!-- Блок участников в лобби (368x171) -->
+  <div class="lobby-counter-block" id="lobbyCounterBlock">
+    <div class="counter-text" id="onlineCounterText">0/26 ЧЕЛ.</div>
+    <div class="progressbar-container">
+      <img src="/static/progress-bg.png" class="progress-track" alt="Track">
+      <div class="progress-fill-mask" id="progressFillMask">
+        <img src="/static/progress-fill.png" class="progress-fill" alt="Progress">
+      </div>
+    </div>
+  </div>
+
+  <!-- Блок QR-кода -->
+  <div class="qr-wrapper" id="qrWrapper">
+    <div class="qr-inner-box">
+      <!-- Замените src="/static/qr.png" или svg на свой файл -->
+      <img src="/static/qr.png" alt="QR Code" class="qr-image" id="qrImg" onerror="renderQrFallback(this)">
+    </div>
+  </div>
+
+  <!-- Блок чата (раскрывается слева при старте семинара) -->
+  <div class="chat-panel" id="chatPanel">
+    <header class="projector-chat-header">
+      <h1 id="projectorChatTitle">Семинар</h1>
+    </header>
+    <div class="projector-messages" id="projectorMessages"></div>
+  </div>
+
+  <script>
+    const MAX_PARTICIPANTS = 26;
+    let membersList = [];
+    let isStarted = false;
+
+    const onlineCounterText = document.getElementById('onlineCounterText');
+    const progressFillMask = document.getElementById('progressFillMask');
+    const projectorChatTitle = document.getElementById('projectorChatTitle');
+    const projectorMessages = document.getElementById('projectorMessages');
+    const reactionsLayer = document.getElementById('reactionsLayer');
+
+    // Фоллбэк генерации QR, если картинка /static/qr.png не найдена
+    function renderQrFallback(imgEl) {
+      const currentUrl = encodeURIComponent(window.location.origin);
+      imgEl.onerror = null;
+      imgEl.src = `https://api.qrserver.com/v1/create-qr-code/?size=358x358&data=${currentUrl}&color=ffffff&bgcolor=1A1919`;
+    }
+
+    function updateOnline(count) {
+      const c = Number(count) || 0;
+      onlineCounterText.textContent = `${c}/${MAX_PARTICIPANTS} ЧЕЛ.`;
+      const percent = Math.min(100, Math.max(0, (c / MAX_PARTICIPANTS) * 100));
+      progressFillMask.style.width = percent + '%';
+    }
+
+    function setStarted(started) {
+      if (isStarted === started) return;
+      isStarted = started;
+      if (isStarted) {
+        document.body.classList.add('chat-active');
+        scrollMessagesToBottom();
+      } else {
+        document.body.classList.remove('chat-active');
+      }
+    }
+
+    function scrollMessagesToBottom() {
+      requestAnimationFrame(() => {
+        projectorMessages.scrollTop = projectorMessages.scrollHeight;
+      });
+    }
+
+    function getMember(authorIndex) {
+      if (!authorIndex || authorIndex === 0) return null;
+      if (membersList[authorIndex - 1]) return membersList[authorIndex - 1];
+      if (membersList[authorIndex]) return membersList[authorIndex];
+      return null;
+    }
+
+    function addMessage(msg) {
+      if (!msg) return;
+
+      if (msg.is_notify) {
+        const notifyEl = document.createElement('div');
+        notifyEl.className = 'proj-notify';
+        notifyEl.textContent = msg.text || '';
+        projectorMessages.appendChild(notifyEl);
+        scrollMessagesToBottom();
+        return;
+      }
+
+      const member = getMember(msg.author);
+      const name = member ? member.name : '';
+      const avatarUrl = member && member.avatar_url ? member.avatar_url : '';
+      const initial = name ? name.charAt(0).toUpperCase() : '?';
+
+      const item = document.createElement('div');
+      item.className = 'proj-msg-item';
+
+      const avatarBox = document.createElement('div');
+      avatarBox.className = 'proj-avatar';
+      if (avatarUrl) {
+        const img = document.createElement('img');
+        img.src = avatarUrl;
+        img.alt = name;
+        img.onerror = () => { avatarBox.textContent = initial; };
+        avatarBox.appendChild(img);
+      } else {
+        avatarBox.textContent = initial;
+      }
+
+      const contentBox = document.createElement('div');
+      contentBox.className = 'proj-msg-content';
+
+      if (name) {
+        const authorEl = document.createElement('div');
+        authorEl.className = 'proj-author-name';
+        authorEl.textContent = name;
+        contentBox.appendChild(authorEl);
+      }
+
+      const bubble = document.createElement('div');
+      bubble.className = 'proj-bubble';
+      bubble.textContent = msg.text || '';
+
+      if (msg.attachment_url) {
+        const attachImg = document.createElement('img');
+        attachImg.src = msg.attachment_url;
+        attachImg.className = 'proj-attachment';
+        attachImg.loading = 'lazy';
+        bubble.appendChild(attachImg);
+      }
+
+      contentBox.appendChild(bubble);
+      item.appendChild(avatarBox);
+      item.appendChild(contentBox);
+
+      projectorMessages.appendChild(item);
+      scrollMessagesToBottom();
+    }
+
+    // Всплывающие эмодзи из серого круга слева снизу
+    function spawnFlyingEmoji(emoji) {
+      const el = document.createElement('div');
+      el.className = 'flying-emoji';
+      el.textContent = emoji;
+
+      // Случайное виляние по горизонтали для живости
+      const shiftMid = (Math.random() * 80 - 20) + 'px';
+      const shiftEnd = (Math.random() * 120 - 40) + 'px';
+      const shiftFinal = (Math.random() * 160 - 60) + 'px';
+
+      el.style.setProperty('--x-shift-mid', shiftMid);
+      el.style.setProperty('--x-shift-end', shiftEnd);
+      el.style.setProperty('--x-shift-final', shiftFinal);
+
+      reactionsLayer.appendChild(el);
+
+      // Удаляем элемент после завершения анимации
+      setTimeout(() => {
+        el.remove();
+      }, 2800);
+    }
+
+    // Подключение к SSE
+    const es = new EventSource('/chat');
+
+    es.addEventListener('init', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        if (data.members) membersList = data.members;
+        if (data.title) projectorChatTitle.textContent = data.title;
+        if (typeof data.online_count !== 'undefined') {
+          updateOnline(data.online_count);
+        }
+
+        projectorMessages.innerHTML = '';
+        if (Array.isArray(data.messages)) {
+          data.messages.forEach(addMessage);
+        }
+
+        if (data.is_started) {
+          setStarted(true);
+        }
+      } catch (err) {
+        console.error('Ошибка обработки init:', err);
+      }
+    });
+
+    es.addEventListener('count', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        if (typeof data.count !== 'undefined') {
+          updateOnline(data.count);
+        }
+      } catch (err) {
+        console.error('Ошибка обработки count:', err);
+      }
+    });
+
+    es.addEventListener('step', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        setStarted(true);
+
+        if (data.is_chat_changer) {
+          projectorMessages.innerHTML = '';
+        }
+        if (data.new_chat_title) {
+          projectorChatTitle.textContent = data.new_chat_title;
+        }
+        if (data.message) {
+          addMessage(data.message);
+        }
+      } catch (err) {
+        console.error('Ошибка обработки step:', err);
+      }
+    });
+
+    es.addEventListener('react', (e) => {
+      try {
+        const data = JSON.parse(e.data);
+        if (data && data.emoji) {
+          spawnFlyingEmoji(data.emoji);
+        }
+      } catch (err) {
+        console.error('Ошибка обработки react:', err);
+      }
+    });
+  </script>
+</body>
+</html>
