@@ -1,9 +1,110 @@
 [
-    {
-        "id": 0,
-        "name": "Nothing",
-        "username": "nothing",
-        "avatar_url": "",
-        "is_admin": false
-    }
+  {
+    "name": "Борис Годунов",
+    "username": "boris_godunov",
+    "avatar_url": "http://80.253.249.18/avatars/Godunov.png",
+    "is_admin": false
+  },
+  {
+    "name": "Василий Шуйский",
+    "username": "VozDuHan146",
+    "avatar_url": "http://80.253.249.18/avatars/Shuiski.png",
+    "is_admin": false
+  },
+  {
+    "name": "Патриарх Филарет",
+    "username": "roma_noff",
+    "avatar_url": "http://80.253.249.18/avatars/Philaret.png",
+    "is_admin": false
+  },
+  {
+    "name": "Народ Московский",
+    "username": "narod_msk",
+    "avatar_url": "http://80.253.249.18/avatars/PeopleMoscow.png",
+    "is_admin": false
+  },
+  {
+    "name": "Бояре и Семибоярщина",
+    "username": "boyars_duma",
+    "avatar_url": "http://80.253.249.18/avatars/Boyars.png",
+    "is_admin": false
+  },
+  {
+    "name": "Дмитрий Иоаннович (I)",
+    "username": "tochno_dima",
+    "avatar_url": "http://80.253.249.18/avatars/Lzhedmitry_I.png",
+    "is_admin": false
+  },
+  {
+    "name": "Марина Мнишек",
+    "username": "imjustagirl",
+    "avatar_url": "http://80.253.249.18/avatars/MarinaMnishek.png",
+    "is_admin": false
+  },
+  {
+    "name": "Дмитрий Иоаннович (II)",
+    "username": "zub_dayu_ya_dima",
+    "avatar_url": "http://80.253.249.18/avatars/Lzhedmitry_II.png",
+    "is_admin": false
+  },
+  {
+    "name": "Иван Болотников",
+    "username": "bolotnikov_ivan",
+    "avatar_url": "http://80.253.249.18/avatars/IvanBolotnikov.png",
+    "is_admin": false
+  },
+  {
+    "name": "Михаил Скопин-Шуйский",
+    "username": "skopin_shuisky",
+    "avatar_url": "http://80.253.249.18/avatars/ScopinShuisky.png",
+    "is_admin": false
+  },
+  {
+    "name": "Король Сигизмунд III",
+    "username": "sigismund_rex",
+    "avatar_url": "http://80.253.249.18/avatars/Sigismund_III.png",
+    "is_admin": false
+  },
+  {
+    "name": "Патриарх Гермоген",
+    "username": "germogen_patr",
+    "avatar_url": "http://80.253.249.18/avatars/Germogen.png",
+    "is_admin": false
+  },
+  {
+    "name": "Прокопий Ляпунов",
+    "username": "lyapunov_prokopy",
+    "avatar_url": "",
+    "is_admin": false
+  },
+  {
+    "name": "Иван Заруцкий",
+    "username": "zarutsky_ivan",
+    "avatar_url": "",
+    "is_admin": false
+  },
+  {
+    "name": "Яков Делагарди",
+    "username": "delagardie_yakov",
+    "avatar_url": "",
+    "is_admin": false
+  },
+  {
+    "name": "Кузьма Минин",
+    "username": "minin_kuzma",
+    "avatar_url": "",
+    "is_admin": false
+  },
+  {
+    "name": "Дмитрий Пожарский",
+    "username": "pozharsky_dmitry",
+    "avatar_url": "",
+    "is_admin": false
+  },
+  {
+    "name": "Михаил Романов",
+    "username": "romanov_mikhail",
+    "avatar_url": "",
+    "is_admin": false
+  }
 ]

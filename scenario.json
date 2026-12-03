@@ -1,12 +1,2030 @@
 [
-    {
-        "is_chat_changer": false, 
-        "mentioned_member": 1,
-        "message": {
-            "author": 0,
-            "text": "Lorem ipsum",
-            "is_notify": false,
-            "attachment_url": ""
-        }
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон I: Выборы царя и Голодные годы (1598–1604)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Фёдор Иоаннович (@syn_ioanna_v3) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
     }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В 1598 году умер последний царь из московской ветви Рюриковичей. Законного наследника он не оставил, и старая династия оборвалась.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Борис Годунов, Василий Шуйский (@VozDuHan146), Патриарх Филарет (@roma_noff), Бояре и Семибоярщина и Народ Московский вступили в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Царь погиб! Что же делать?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Годунов, будучи регентом, бывшим опричником и братом жены царя имел высокие шансы на престол.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 1,
+      "text": "Я могу продолжить управление страной, но теперь в лице царя",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 1,
+    "message": {
+      "author": 2,
+      "text": "@boris_godunov У меня тоже в дальних родичах Рюриковичи есть, вчера служили с тобой на равных. С чего бы это тебе быть царём?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 2,
+    "message": {
+      "author": 5,
+      "text": "Тише, @VozDuHan146. Оставь свои личные обиды и разборки с ним на потом.\nЕсли посадить на трон кого-то из старых князей, остальные роды сразу начнут войну друг с другом. При покойном Фёдоре страной всё равно правил Борис, так что... \nКак-то слишком всё хорошо складывается для Бориса. Не он ли царевича убил?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 1,
+      "text": "Что вы! Как бы я посмел? Я готов даже расследование провести",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "А не подделают ли твоё расследование?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 2,
+    "message": {
+      "author": 1,
+      "text": "В таком случае пусть его проведёт @VozDuHan146!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Некоторое время спустя, расследование пришло к выводу, что царевич и правда закололся сам, играя в ножички.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Мы... Пришли к выводу, что царевич и правда закололся сам. Годунов здесь не при чем.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 1,
+    "message": {
+      "author": 5,
+      "text": "Становись же царём, @boris_godunov ",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 1,
+      "text": "Нее-ет, что вы. Как я целую страну возьму в руки?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "3 раза Годунов отказывался от престола, чтобы показать, что он его \"не желал\". И после мог принять его, сохранив статус праведного человека",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 1,
+      "text": "Я готов взять на себя этот тяжкий крест ради страны и народа",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Борис Годунов назначен администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В России появился первый выборный царь (удивительное явление). Бояре и народ терпят его, пока в стране есть хлеб и спокойствие.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 3,
+    "message": {
+      "author": 1,
+      "text": "@roma_noff @roma_noff не хотелось бы иметь законных конкурентов на престол. Ничего личного, просто политика. В ссылку",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Филарет (#roma_noff) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 5,
+    "message": {
+      "author": 1,
+      "text": "Нужно поднимать Русь. Зовите западных мастеров к нам, а детей своих @boyars_duma отправим заграницу, пусть учатся. А взяточников накажем.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Отличные решения! Стоп... Наказывать взяточников?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Август на дворе, а по ночам мороз и снег! Рожь погибла, урожая нет.",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/spXWHhE.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Мороз и Голод вступили в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Из-за извержения вулкана в Перу небо затянуло пеплом, и в России три года подряд стоят летние заморозки. Цены на хлеб выросли в 100 раз (спасибо спекулянтам).",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Помещики разорились и больше не могут кормить людей. Мы выгоняем со дворов и крестьян, и вооружённых боевых холопов.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Разбой вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Тысячи обученных воинов остались на дорогах без еды и крыши над головой. В 1603 году под Москвой вспыхивает восстание Хлопка Косолапа, которое подавляют.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 1,
+      "text": "Откройте амбары, дайте средств. Пока что пусть от бедных помещиков можно будет уходить. Сначала - выжить",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "В Москве дают деньги и хлеб, все в столицу!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Естественно, на всех не хватает и теперь толпа злых и голодных людей с оружием в округе Москвы.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Эти три года голода присланы Богом в наказание за выборного царя с кровью на руках!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон II: Явление Лжедмитрия I и смерть Годунова (1604–1605)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович (@tochno_dima) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович (@tochno_dima) пригласил в чат Короля Сигизмунда III (@sigismund_rex) и польскую шляхту.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 11,
+      "text": "Я, конечно, сам вступать в это не буду, но дворянам своим не запрещаю",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 1,
+    "message": {
+      "author": 6,
+      "text": "@boris_godunov Освобождай трон! Я царевич Дмитрий, чудом спасся от твоих убийц в Угличе.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 6,
+    "message": {
+      "author": 1,
+      "text": "@tochno_dima Ты беглый монах Григорий Отрепьев! Откуда у тебя польские отряды и деньги на поход?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Официально Польша в войну не вступает, но магнаты Мнишеки и Ватикан дали ему отряды и деньги. Взамен он пообещал жениться на Марине Мнишек, отдать пограничные земли и привести Россию к католичеству.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Войско у самозванца маленькое, и первые крупные бои он проигрывает. Но срабатывает вера в природного царя, и южные города сами открывают ему ворота.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Пусть этот Дмитрий свалит Годунова, а потом мы легко справимся с молодым государём.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 1,
+      "text": "В груди жжёт, в глазах всё плывёт...",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/qRtw3ka.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Борис Годунов покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В апреле 1605 года Борис Годунов внезапно умирает от болезни, и престол переходит к его шестнадцатилетнему сыну Фёдору.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Фёдор Годунов назначен администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Армия под Кромами во главе с Басмановым и Голицыными уже перешла на сторону Дмитрия. Фёдор мешает, убираем его и его мать.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Фёдор Годунов покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Венчанного царя Фёдора задушили люди заговорщиков. Впервые подданные убили законного правителя",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон III: Евро-царь, вилка и выстрел из пушки (1605–1606)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 6,
+      "text": "Как бы подтвердить что я Дмитрий... А, точно, поеду к его матери. Ой, то есть, своей матери :d",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Естественно, быть матерью царя как-то лучше, чем женщиной в монастыре. Мать признает в Отрепьеве сына Дмитрия.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 6,
+    "message": {
+      "author": 2,
+      "text": "@tochno_dima Я сам в 1591 году разбирался в Угличе, но сейчас первым подтверждаю, что ты живой и настоящий царь. А там... Годунов убить угрожал!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович (#tochno_dima) назначен администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Новый царь возвращает из ссылки Филарета и делает его митрополитом. \nШуйского вскоре ловят на первом заговоре, Дмитрий милует его прямо на плахе.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Филарет (#roma_noff) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 2,
+    "message": {
+      "author": 6,
+      "text": "@VozDuHan146 Отправляю тебя в недалёкую ссылку, но через пару месяцев прощу. Хочу править миром и добром.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 6,
+    "message": {
+      "author": 11,
+      "text": "@tochno_dima Прошёл почти год. Где обещанный Смоленск, где Северская земля и переход к католичеству?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 11,
+    "message": {
+      "author": 6,
+      "text": "@sigismund_rex Русскую землю отдавать нельзя, иначе меня завтра же свергнут. Но вот свадьбу...",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Марина Мнишек (#imjustagirl) вступила в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "На свадьбу въехали две тысячи вооружённых поляков! Москвичей выселяют из домов под их постой, собирают деньги на пир, а гости стреляют на улицах и задирают женщин.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Что творится?! На нашей земле нас притесняют какие-то чужеземцы",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Венчание устроили 8 мая, перед постной пятницей и Николиным днём. Марина отказалась креститься в православие, по Кремлю ходят иезуиты, а через два дня царь разрешил во дворце лютеранскую проповедь.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "На свадебном пиру подали запретную телятину, а Марина ест какой-то вилкой! Царь бреет бороду, носит польское платье, не спит после обеда и даже после первой брачной ночи не пошёл в баню.\nЧто ж на Руси творится то?..",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 6,
+      "text": "В Европе так живут образованные люди, да и некогда мне спать днём. Скоро всё будет по-новому!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Просто так зарезать его в Кремле нельзя, стрельцы и народ вступятся за помазанника Божьего. Сначала отрежем царя от польской охраны и докажем всем, что он самозванец.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В ночь на 17 мая 1606 года заговорщики во главе с Шуйским и Голицыным от имени самого царя сокращают немецкую стражу во дворце со ста до тридцати человек, оставляют ворота открытыми и помечают польские дворы.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Звоните в набат! Поляки хотят убить нашего царя и бояр! Спасайте государя!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Бей поляков!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Толпа громит польские дома и убивает 524 человека, пока стрельцы по приказу бояр охраняют послов и Мнишеков. Отрезав царя от главной военной силы, Шуйский с отрядом въезжает в открытый Кремль.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Теперь во дворец! Хватайте злого еретика!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Воеводу Петра Басманова, который пытался остановить нападавших, закалывают ножом. Дмитрий выпрыгивает из окна на строительные леса, срывается вниз и разбивается. Подобравшие его стрельцы сначала встают на защиту царя.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Если не отойдёте, мы вырежем ваши семьи в стрелецких слободах. К тому же инокиня Марфа только что отреклась от него и сказала, что её настоящего сына убили в Угличе.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "После отречения матери стрельцы отступают, и заговорщики застрелили Дмитрия. Голый труп выложили на Красной площади.",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/eFnNX99.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович (#tochno_dima) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "После похорон в конце мая ударили морозы, а на могиле видны странные огни! Земля его не принимает.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Выкопать тело, сжечь и выстрелить пеплом из пушки в сторону Польши!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Переворот удался, но помощник убитого царя Михаил Молчанов вырвался из Москвы с золотой государственной печатью. Юг страны трупа не видел и скоро получит письма о новом чудесном спасении Дмитрия.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон IV: Выкликнутый царь и два админа сразу (1606–1609)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "19 мая 1606 года Земский собор созывать не стали. На Красную площадь привели верную толпу, и она выкрикнула царём Василия Шуйского.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Василий Шуйский (#VozDuHan146) назначен администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Мы с тобой царя только что свергли, так что веры тебе как-то мало.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Целую крест и даю запись. Обещаю никого не проливать крови без суда Боярской думы, не трогать имущество невиновных родственников и не верить пустым доносам.\nP.S. На бояр 😇",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "А чтобы новые самозванцы больше не появлялись, везём из Углича нетленные мощи царевича Дмитрия. Объявляю его святым мучеником, которого убил Борис Годунов.",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/rN1N6uq.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "При Годунове ты писал, что мальчик сам зарезался. Прошлым летом клялся, что он спасся, а теперь винишь Годунова. Нет тебе веры",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Так нас это... Околдовали!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Новым патриархом ставят жёсткого Гермогена. Тем временем южные города, получавшие от прежнего царя налоговые льготы, отказываются присягать Шуйскому, и туда доходят письма Молчанова с царской печатью.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Гермоген (#germogen_patr) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Иван Болотников (#bolotnikov_ivan), Прокопий Ляпунов (#lyapunov_prokopiy) и Казаки (#kazaki_volnye) вступили в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 2,
+    "message": {
+      "author": 9,
+      "text": "@VozDuHan146 Царь Дмитрий спасся и поставил меня главным воеводой! Свергнем боярского выдвиженца!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 13,
+      "text": "Мы с рязанскими и тульскими дворянами тоже идём против московской верхушки, которая забрала себе всю власть.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Осенью 1606 года в одном войске под Москвой сошлись люди с противоположными целями. Беглые крестьяне и холопы хотят перебить господ, а служилые дворяне борются только за свои земли и права.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 9,
+      "text": "Рассылаю грамоты по сёлам! Холопы и крестьяне, бейте своих господ и делите их имущество!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 12,
+      "text": "Болотников поднимает холопов против церкви и закона! Дворяне, опомнитесь, завтра ваши же люди перережут вас самих.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 13,
+      "text": "На грабёж усадеб мы не соглашались. Я ухожу к царю Шуйскому.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В ноябре уходит Ляпунов, а 2 декабря прямо во время боя у Нижних Котлов к царю переходит тульский отряд Истомы Пашкова. Молодой воевода Михаил Скопин-Шуйский разбивает повстанцев.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 9,
+      "text": "Уходим в Калугу, а потом в Тулу к казаку Илейке Муромцу, который назвался царевичем Петром. Нас двадцать тысяч за крепкими стенами.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 9,
+    "message": {
+      "author": 2,
+      "text": "@bolotnikov_ivan В Стародубе уже появился какой-то второй Дмитрий, так что мне некогда сидеть под Тулой. Сдавайтесь, обещаю не пролить вашей крови.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Тульский дворянин Иван Кравков подсказал царским войскам перегородить плотиной реку Упу. Город затопило, хлеб и порох промокли. После сдачи в октябре 1607 года Шуйский сдержал слово буквально: Илейку повесили, а Болотникова ослепили и утопили под льдом. Кровь при этих казнях не пролилась.",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/PjjBI2D.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Иван Болотников (#bolotnikov_ivan) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 14,
+      "text": "Рядовых бойцов царь отпустил, поэтому мы сразу уходим в Стародуб к новому Дмитрию.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович 2 (#zub_dayu_ya_dima) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 7,
+      "text": "Да это же мой муж Дмитрий!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович (#zub_dayu_ya_dima) назначен администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Весной 1608 года польские наёмники нового самозванца громят под Болховом войско царского брата Дмитрия Шуйского и ставят лагерь в подмосковном Тушине. В стране сразу два царя: один сидит в Кремле, другой под Москвой.",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/bzxiGf6.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 8,
+      "text": "В Тушине у нас своя Боярская дума, свои приказы и налоги с половины страны. Кто перейдёт ко мне, получит двойное жалованье и новые поместья.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "А можно же поторговаться: утром у Шуйского, вечером - в Тушино за землёй.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Пока бояре бегают между двумя лагерями, тушинские поляки Сапеги и Лисовского шестнадцать месяцев осаждают Троице-Сергиев монастырь, чтобы разграбить казну и отрезать Москву от севера.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 3,
+      "text": "Меня схватили в Ростове, содрали рясу и силой привезли в Тушино. Объявили местным патриархом, но полного поставления я не принимаю и держусь осторожно",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон V: Шведский кредит, Скопин-Шуйский и крах (1609–1610)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 2,
+      "text": "Денег в казне нет, а свои полки разбиты. Надо попросить корпус наемников у Швеции под началом Якоба Делагарди. За помощь отдадим крепость Корелу с уездом и откажемся от прав на Ливонию.",
+      "is_notify": false,
+      "attachment_url": "https://i.imgur.com/EjMvBj9.png"
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Михаил Скопин-Шуйский (#skopin_shuisky) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 10,
+      "text": "Собираем северное ополчение в Калязине. Вместе со шведами разбиваем тушинцев и снимаем блокаду с Москвы.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Тушинский лагерь разваливается, второй самозванец бежит в Калугу, а Филарет отправляет из-под Тушина послов к польскому королю звать на русский трон королевича Владислава.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 11,
+      "text": "Польша воюет со Швецией! Шуйский нарушил мир. Я объявляю открытую войну. Осаждаем Смоленск!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Смоленск под началом воеводы Михаила Шеина держится двадцать месяцев. В это время в спасённой Москве народ любит Скопина-Шуйского гораздо больше, чем самого царя.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 10,
+    "message": {
+      "author": 13,
+      "text": "@skopin_shuisky Шуйский слаб и потерял доверие. Забирай трон вместо дяди, мы с дворянами поддержим.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 10,
+      "text": "Отказываюсь. К власти не стремлюсь и против родственника не пойду.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В апреле 1610 года на пиру жена царского брата Дмитрия Шуйского подносит полководцу чашу, и через несколько часов двадцатитрёхлетний Скопин-Шуйский умирает.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Михаил Скопин-Шуйский (#skopin_shuisky) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Царь отравил лучшего полководца страны из зависти и страха!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В июне против небольшого отряда гетмана Жолкевского у деревни Клушино выходит тридцатипятитысячная русско-шведская армия под началом бездарного брата царя Дмитрия Шуйского.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Вас тридцать пять тысяч против семи тысяч поляков! Почему вы бежите?!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Шведским наёмникам не заплатили жалованье, и они договорились с поляками о выходе из боя. Русские полки не стали воевать за ненавистного Дмитрия Шуйского, а тот бросил обоз и сбежал босиком.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 2,
+    "message": {
+      "author": 13,
+      "text": "@VozDuHan146 Из-за тебя всё развалилось, уходи с престола!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В июле 1610 года дворяне во главе с братом Прокопия, Захаром Ляпуновым, и толпой сводят Шуйского с трона и насильно постригают в монахи в Чудовом монастыре. Бывший царь молчит, и монашеский обет за него произносит другой человек (что он в будущем будет использовать как доказательство невалидности этого пострижения).",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Василий Шуйский (#VozDuHan146) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон VI: Семибоярщина, оккупация и сбор на рейд (1610–1611)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Бояре и Семибоярщина назначены администраторами.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Власть перешла к семи знатным боярам: Мстиславскому, Воротынскому, Голицыну, Шереметеву, Трубецкому, Лыкову-Оболенскому и Ивану Романову. Нужно срочно искать царя.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 12,
+      "text": "Почему ищете чужого, когда можно выбрать русского? Хотя бы кого-то из Голицыных или юного Михаила Романова.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Выборные русские цари провалились уже дважды! Ни один знатный род не признает равного соседа выше себя. Нам нужен государь с царской кровью, у которого нет своих кланов в Москве, чтобы страной через него правила Дума.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 11,
+    "message": {
+      "author": 5,
+      "text": "@sigismund_rex Зовём на русский престол вашего пятнадцатилетнего сына Владислава! Но мы сохраним Думу и старые законы.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 12,
+      "text": "Моё главное условие: Владислав обязан креститься в православие, иначе я его не благословлю.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "17 августа 1610 года гетман Жолкевский подписывает договор на этих условиях, и в Москве даже начинают чеканить монеты с именем Владислава. Но в сентябре к городу снова подходит второй Лжедмитрий.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Городские низы сейчас поднимут бунт в его пользу и перережут всех бояр! Надо пустить польский гарнизон в Кремль заранее, пока Владислав ещё едет. Поляки хотя бы защитят нас от толпы.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В ночь на 21 сентября бояре тайно впускают поляков в Кремль и Китай-город, хотя сам Жолкевский предупреждал, что после такого город и земля восстанут. Когда под Смоленск к королю приезжает великое посольство во главе с Филаретом и Голицыным, Сигизмунд уже знает, что Москва в его руках.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 11,
+      "text": "Обещания сына отменяю! Православия не будет, сына в Москву не пущу, отдавайте Смоленск, а русским царём стану я сам.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Сигизмунд был ревностным католиком и хотел объединить Россию с Польшей, чтобы за счёт русских сил вернуть себе шведский трон и отчитаться перед сеймом взятием Смоленска.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В декабре 1610 года в Калуге на охоте крещёный татарский князь Пётр Урусов убивает второго Лжедмитрия из мести за казнь своего друга.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дмитрий Иоаннович (#zub_dayu_ya_dima) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Последний самозванец погиб, и спор за русского царя закончился. Дальше в стране идёт война против чужих войск.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 12,
+      "text": "Нас обманули, дело идёт к присоединению к Польше! Освобождаю всех от присяги Владиславу. Собирайте отряды по городам и идите спасать Москву.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Гермоген сидит под домашним арестом на Патриаршем дворе, но верные писцы переписывают его грамоты, прячут в сапоги и выносят к гонцам для рассылки в Рязань, Нижний Новгород и Казань. Весной 1611 года Сигизмунд арестовывает непокорных послов Филарета и Голицына, а в Москве вспыхивает восстание.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Филарет (#roma_noff) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Поляки подожгли деревянный город и заперлись в Кремле, а патриарха бросили в каменный подвал Чудова монастыря! Собираемся в поход.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Гермоген (#germogen_patr) заблокирован администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон VII: Два ополчения и освобождение Москвы (1611–1612)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Весной 1611 года Первое ополчение подошло к Москве. ",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 13,
+      "text": "Я привёл дворян, со мной казаки Заруцкого и бывшие тушинцы князя Трубецкого. Осаждаем поляков в Кремле.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 13,
+    "message": {
+      "author": 14,
+      "text": "@lyapunov_prokopiy С тобой воевать пойдём, но вы хотите возвращать беглых крестьян прежним хозяевам. Нам такое не годится.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 13,
+      "text": "Без крестьян дворянские имения стоят пустые, нам служить не на что. Надо же навести порядок!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Польский комендант Гонсевский использует эту ссору и подбрасывает казакам поддельную грамоту якобы от Ляпунова с призывом бить и топить казаков. 22 июля 1611 года на круге казаки зарубили Ляпунова.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Прокопий Ляпунов (#lyapunov_prokopiy) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Дворяне уходят, и ополчение разваливается. Тем же летом после двадцати месяцев голода и цинги пал Смоленск, а шведы с Делагарди штурмом взяли Великий Новгород.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Кузьма Минин (#kuzma_minin) и Дмитрий Пожарский (#knyaz_pozharsky) вступили в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 17,
+    "message": {
+      "author": 16,
+      "text": "@pozharsky_dmitry Первое ополчение развалилось из-за борьбы за власть и безденежья. В Нижнем Новгороде разделим дела: я отвечаю за казну и обозы, а ты командуешь армией.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 16,
+      "text": "Войску будем платить твёрдое жалованье, чтобы бойцы не грабили города и сёла.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Вы вводите обязательный налог в пятую деньгу, то есть двадцать процентов от доходов и имущества! С чего купцам и горожанам столько платить?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 17,
+      "text": "Если волжскую торговлю разграбят банды и поляки, вы потеряете все деньги. Каждую копейку записываем в книги как государственный заём, после победы казна вернёт долг.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В феврале 1612 года в темнице Чудова монастыря умирает от голода восьмидесятилетний патриарх Гермоген, так и не уступивший полякам.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Гермоген (#germogen_patr) покинул чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Весной 1612 года Второе ополчение уходит вверх по Волге в Ярославль, подальше от казачьих лагерей под Москвой. За четыре месяца там создают признанный всеми Совет всея земли, собирают деньги с севера и Поволжья и отвлекают шведов переговорами о приезде шведского принца.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Испугавшись сильной армии, казачий атаман Заруцкий уходит с Мариной Мнишек на юг, а отряды князя Трубецкого остаются под Москвой. В августе на помощь голодающему кремлёвскому гарнизону идёт польский гетман Ходкевич с большим обозом продовольствия.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 17,
+      "text": "Выдерживаем три дня упорных боёв у самой Москвы! Не пускаем обоз к Кремлю.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Ходкевич отступает без припасов, в Кремле начинается голод. 22 октября по старому стилю, или 4 ноября по новому календарю, ополченцы берут Китай-город, а 26 октября польский гарнизон сдаётся.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Бояре и Семибоярщина сняты с должности администратора.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": true,
+    "new_chat_title": "Сезон VIII: Новый царь и расплата за мир (1613–1618)",
+    "mentioned_member": -1,
+    "message": null
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "В начале 1613 года на Земский собор в разорённую Москву съехались от семисот до полутора тысяч человек: бояре, дворяне, горожане, казаки, стрельцы и черносошные крестьяне.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 4,
+      "text": "Никаких иноземцев на престол и никакого трёхлетнего сына Марины Мнишек.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 17,
+      "text": "Страна свободна, пора выбрать русского государя.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 16,
+    "message": {
+      "author": 5,
+      "text": "@knyaz_pozharsky Только не тебя! По родовому чину ты всего лишь стольник, старые боярские семьи под тобой служить откажутся.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 14,
+      "text": "И никаких боярских жребиев мы тоже не пропустим! Нас в Москве десять тысяч вооружённых казаков против полутора тысяч дворян. Боярский царь нам быстро припомнит тушинские грабежи.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 5,
+      "text": "Тогда шестнадцатилетний Михаил Романов. Он в родстве со старой династией через первую жену Грозного Анастасию, а его отец Филарет сидит в польском плену и не запачкал имя службой полякам. К тому же Миша молод, будем направлять его сами.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 14,
+      "text": "Филарет был с нами ещё в Тушине и наших людей не тронет. Согласны на Михаила!",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Михаил Романов (#mikhail_romanov) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 18,
+      "text": "Мать долго не хотела отпускать меня из костромского монастыря, но послы Земского собора всё же смогли уговорить. В июле 1613 года венчаюсь на царство.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Михаил Романов (#mikhail_romanov) назначен администратором.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "К 1614 году остатки мятежников добивают. Атамана Заруцкого и Марину Мнишек ловят на реке Яик, атамана сажают на кол, а трёхлетнего сына Марины вешают, чтобы больше никто не выдавал себя за наследника. Но казна пуста, а войны с Польшей и Швецией продолжаются.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Марина Мнишек (#imjustagirl) покинула чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 11,
+      "text": "Армия у вас истощена. В 1617 году шведы забирают у России выход к Балтийскому морю по Столбовскому миру, а в 1618 году мой сын Владислав с двадцатью тысячами запорожских казаков Сагайдачного дошёл до самой Москвы.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Ночной штурм столицы отбили, но воевать на два фронта больше нельзя. По Столбовскому миру шведам уступили Корелу и Ижорскую землю, но вернули Великий Новгород. Теперь по Деулинскому перемирию 1618 года нужно отдать Польше Смоленск, Чернигов и Северскую землю на четырнадцать с половиной лет.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": 17,
+    "message": {
+      "author": 4,
+      "text": "@mikhail_romanov Мы же сами выгнали поляков из Кремля! Зачем отдавать свои города уже после победы?",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 18,
+      "text": "Нам нужна передышка, чтобы собрать налоги и восстановить войско. К тому же поляки возвращают пленных, и домой едет мой отец. А нижегородцам мы честно выплачиваем сорок пять тысяч рублей старого долга.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "Патриарх Филарет (#roma_noff) вступил в чат.",
+      "is_notify": true,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 3,
+      "text": "Теперь наводим жёсткий порядок. Через четырнадцать лет срок перемирия закончится, и мы сразу пойдём отбивать Смоленск. С выборами царя и договорами с боярами покончено.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  },
+  {
+    "is_chat_changer": false,
+    "new_chat_title": "",
+    "mentioned_member": -1,
+    "message": {
+      "author": 0,
+      "text": "За годы Смуты погибла и разбежалась от четверти до трети населения, в центре страны пустовало свыше половины пашен. Из-за разорения и нехватки рабочих рук крестьян к 1649 году окончательно привязали к земле. Земские соборы созывали только ради новых налогов, поэтому вскоре люди сами перестали на них ездить, и царская власть стала единоличной.",
+      "is_notify": false,
+      "attachment_url": ""
+    }
+  }
 ]

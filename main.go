@@ -134,8 +134,8 @@ func main() {
 
 	http.HandleFunc("POST /react", reactHandler(broker))
 
-	// fs := http.FileServer(http.Dir("./static"))
-	// http.Handle("/", fs)
+	fs := http.FileServer(http.Dir("./static"))
+	http.Handle("/", fs)
 
 	fmt.Println("Сервер запущен на http://localhost:8080/")
 	http.ListenAndServe(":8080", nil)
